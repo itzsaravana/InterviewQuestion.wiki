@@ -12,7 +12,7 @@
  * Loging 
   *  Zipkin and sleuth
       It is used to generate the trace id, span id and add these information to the service calls in the headers
-        > trace id common for all microservice for a request
+        ->trace id common for all microservice for a request
           span id unique for each service 
  * Exception 
      @ControllerAdviser, @ExceptionHandeler
