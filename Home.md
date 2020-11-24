@@ -21,4 +21,18 @@
  * try with resources 
  * spring configuratiion
  * spring bean lifecycle.
+
+
+
+
+
+1. Lambda Expreessions
+2. Functional Interfaces
+3. Default methods in Interface
+4. Static Methods in Interfaces.
+5. Predicate
+6. Function
+7. Consumer
+8. Supplier
+9. Method Refernce & Constructor Reference by Double Colon(::) Operator.
   
